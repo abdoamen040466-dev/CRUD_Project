@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- ^========|> Favicon  -->
+    <link rel="icon" href="./assets/imgs/favicon.png" />
+    <!-- ^========|> Lora Font  -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- *========|> Font awesome library -->
+    <link rel="stylesheet" href="./assets/css/all.min.css" />
+    <!-- *========|> Bootstrap -->
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css" />
+    <!-- *========|> Main stylesheet -->
+    <link rel="stylesheet" href="./assets/CSS/style.css" />
+  </head>
+  <body>
+    <main>
+      <section class="my-4">
+        <div class="container">
+          <h1 class="text-center h2">Product Management System</h1>
+          <form id="productForm" class="mt-4">
+            <div class="form-floating mb-3">
+              <input
+                type="text"
+                class="form-control"
+                id="name"
+                placeholder="Enter Your Name"
+                autocomplete="off"
+                oninput="validateName()"
+              />
+              <label for="floatingInput">Name</label>
+              <p class="error d-none">
+                Name must start with capital letter followd by 3 charecters or
+                more
+              </p>
+            </div>
+            <div class="form-floating mb-3">
+              <input
+                type="text"
+                class="form-control"
+                id="category"
+                placeholder="Category"
+                list="categories"
+                autocomplete="off"
+                oninput="validateCategory()"
+              />
+              <label for="floatingPassword">Category</label>
+              <p class="error d-none">
+                Category must start with capital letter followd by 3 charecters or
+                more
+              </p>
+
+              <datalist id="categories">
+                <option>Mobile</option>
+                <option>Laptop</option>
+                <option>Screen</option>
+                <option>Camera</option>
+                <option>T-Shirt</option>
+              </datalist>
+            </div>
+            <div class="form-floating mb-3">
+              <input
+                type="number"
+                class="form-control"
+                id="price"
+                placeholder="Price"
+                autocomplete="off"
+                oninput="validatePrice()"
+              />
+              <label for="floatingPassword">Price</label>
+              <p class="error d-none">
+                price must be between 1 and 100
+              </p>
+            </div>
+            <div class="form-floating mb-3">
+              <textarea
+                class="form-control"
+                id="description"
+                placeholder="Description"
+                oninput="validateDescription()"
+              ></textarea>
+              <label for="floatingPassword">Description</label>
+              <p class="error d-none">
+                Description must be between 25 and 100 characters
+              </p>
+            </div>
+
+            <div class="mb-3">
+              <input
+                type="file"
+                class="form-control"
+                name=""
+                id="imageInput"
+                accept="image/*"
+                oninput=""
+              />
+              <div class="pathContainer d-flex mt-1 align-items-center gap-2 d-none">
+                <i class="fa-solid fa-link"></i>
+                <p id="imagePath" class="mb-0"></p>
+              </div>
+            </div>
+            <button
+              type="button"
+              id="add-btn"
+              class="btn btn-primary"
+              onclick="addProduct()"
+            >
+              Add Product
+            </button>
+            <button
+              type="button"
+              id="update-btn"
+              class="btn btn-info d-none"
+              onclick="updateProduct()"
+            >
+              Update Product
+            </button>
+          </form>
+
+          <div class="mt-4">
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="Search Products...."
+              class="form-control w-75 mx-auto"
+              oninput="searchProduct()"
+            />
+          </div>
+
+          <div id="productContainer" class="row mt-5 g-4"></div>
+        </div>
+      </section>
+    </main>
+    <!-- ?========|> Bootstrap Js file -->
+    <script src="./assets/JS/bootstrap.bundle.min.js"></script>
+    <!-- ?========|> Main Js file -->
+    <script src="./assets/JS/index.js"></script>
+  </body>
+</html>
