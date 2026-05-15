@@ -20,8 +20,9 @@ A simple and responsive CRUD (Create, Read, Update, Delete) web application buil
 
 ## 📸 Project Preview
 
-<img width="100%" alt="CRUD Project Preview" src="https://via.placeholder.com/1200x600?text=CRUD+Project+Preview">
-
+<p align="center">
+  <img src="assets/imgs/preview.png" width="100%">
+</p>
 ## 📂 Project Structure
 
 ```bash
